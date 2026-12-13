@@ -1,0 +1,9 @@
+{
+  "checkpoint": "models/tinystories/phase4-runs/20261210T220548_v5_warmstart_seed47/best.pt",
+  "sha256": "16e1e45c4e554b20dc2637508f60795aafda4af78155341580069a5a1298de77",
+  "seed": 47,
+  "dataset_version": "v5",
+  "selection": "validation only; prior manifests preserved",
+  "validation_accuracy": 0.99925,
+  "protocol": "phase4-edge-marks-parent-allowed-v4"
+}

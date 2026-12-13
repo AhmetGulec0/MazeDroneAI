@@ -1,0 +1,9 @@
+{
+  "checkpoint": "models/tinystories/phase4-runs/20261210T182003_warmstart_seed45/best.pt",
+  "sha256": "dde48660a9304f7d119d3a9f2cf8f9d255eed42f04ad083d8b35311a381688b5",
+  "seed": 45,
+  "dataset_version": "v3",
+  "selection": "validation only; V2 manifest preserved",
+  "validation_accuracy": 0.994,
+  "protocol": "compact-v1-original-512-tokenizer"
+}

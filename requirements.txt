@@ -1,0 +1,3 @@
+# Ubuntu 24.04 / CPython 3.12; explicit direct dependencies.
+mavsdk==4.4.0
+pytest==9.2.0

@@ -1,0 +1,17 @@
+{
+  "ubuntu": "24.04",
+  "python": "3.12 (Ubuntu security patch updates allowed)",
+  "px4_tag": "v1.16.0",
+  "px4_commit": "6ea3539157ca358c70a515878b77077af7d4611d",
+  "gazebo": "Harmonic / gz-sim 8.16.0; exact packages pinned in gazebo-packages.lock and gazebo-apt.preferences",
+  "mavsdk": "4.4.0",
+  "pytest": "9.2.0",
+  "ollama": "0.40.21",
+  "model": "gemma3:4b",
+  "model_registry_digest_prefix": "68ceab7e468a",
+  "ros2_optional": "Jazzy (not required for Phase 1)",
+  "status": "Phase 2 Easy Maze runtime and GUI verified; final prompt v4 completed 3 independent flights",
+  "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "gazebo_models_commit": "e05f4312d3f28aa621157610584a4870406cb6d3",
+  "phase2_prompt": "phase2-compact-sensors-v4"
+}

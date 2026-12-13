@@ -1,0 +1,9 @@
+{
+  "checkpoint": "models/tinystories/runs/20261210T122218_full_seed44/best.pt",
+  "sha256": "c9f9954388e0b616510892e2f2f3b4813ef3efde0ce0d4f9ffe40ece51efd926",
+  "seed": 44,
+  "selection": "validation accuracy then validation macro-F1, then smaller seed; test not used",
+  "validation_accuracy": 0.999,
+  "protocol": "compact-v1-original-512-tokenizer",
+  "dataset_version": "v2"
+}

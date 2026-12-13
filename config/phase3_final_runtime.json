@@ -1,0 +1,8 @@
+{
+  "signature": "6f63183705c2913788462e786f933a96850e30b70dcb72c0d8eee948f1cbdfc0",
+  "manifest": "results/phase3/frozen/6f63183705c2913788462e786f933a96850e30b70dcb72c0d8eee948f1cbdfc0/manifest.json",
+  "frozen_at": "2026-12-10T17:00:00.666202+00:00",
+  "previous_signature": "b4e834388606a26dbbe7e9d3006b27cbb8cf82de823e96cd032d7c7bdc9e8bb1",
+  "startup_version": "onboard-reference-hold-v2",
+  "change": "Bounded HOVER holds actual pre-takeoff onboard position; no map/goal input; >1.25 m drift aborts"
+}
