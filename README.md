@@ -10,6 +10,10 @@ Projeyi C:/ProjeX/MazeDroneAI konumuna açın. Windows, WSL Ubuntu-24.04 (mazedr
 - Paneli PowerShell'de `./scripts/start_dashboard.ps1` ile açın. Panel ortamı ilk kurulumda WSL'de `bash scripts/setup_dashboard.sh` ile hazırlanır. Panelde Easy V2 veya Medium V2, TinyStories ve **ArduPilot ile Başlat** seçilir.
 - Türkçe yazılı komutlar TR-Dron-Ek Ek2 INT8 ve C99 ile çözümlenir, önizleme ve açık onay istenir. Deneysel Realtek/Vosk girişi kardeş BinaryLED-AI projesindeki yerel ses ortamını kullanır. [Komutlar ve lisans](integrations/turkish_commands/README.md)
 
+## Bağımsız akademik inceleme
+
+[V5 ham eğitim geçmişi, baseline, checkpoint zinciri, veri ayrımları, Easy V2 ve Medium V2 LLM kararları ve tarihsel test girdileri](docs/V5_REVIEW_EVIDENCE.md).
+
 ## Önceki PX4 kayıtları
 
 ## Phase 4 — Türkçe yerel görev kontrol paneli

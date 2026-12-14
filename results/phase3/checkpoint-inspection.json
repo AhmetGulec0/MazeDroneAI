@@ -1,0 +1,170 @@
+{
+  "model_args": {
+    "dim": 64,
+    "n_layers": 5,
+    "n_heads": 8,
+    "n_kv_heads": 4,
+    "vocab_size": 512,
+    "multiple_of": 4,
+    "max_seq_len": 512,
+    "dropout": 0.05
+  },
+  "parameters": 260032,
+  "vocab": 512,
+  "bos": 1,
+  "eos": 2,
+  "files": {
+    "readme.md": {
+      "sha256": "b743d79e10d9fdd57686aaef8fbb8ac337672dc0e098f9aebe672e4faea06ba4",
+      "registry_sha256": null,
+      "bytes": 2804
+    },
+    "stories260K.bin": {
+      "sha256": "b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696",
+      "registry_sha256": "b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696",
+      "bytes": 1056540
+    },
+    "stories260K.pt": {
+      "sha256": "eec953f9d0f139e894ef8996302680e64b24813c7a98425424f5c85f7cf4abb1",
+      "registry_sha256": "eec953f9d0f139e894ef8996302680e64b24813c7a98425424f5c85f7cf4abb1",
+      "bytes": 1061090
+    },
+    "tok512.bin": {
+      "sha256": "037cb335abb25d1fa9e8ecae30ed2a3a8ace9302862ebcdc05d51a6bbb10c312",
+      "registry_sha256": "037cb335abb25d1fa9e8ecae30ed2a3a8ace9302862ebcdc05d51a6bbb10c312",
+      "bytes": 6227
+    },
+    "tok512.model": {
+      "sha256": "dfff07d929db979913f166ec94a6f5ecad4c70cfed8eb5c9cbe7e464455e46f5",
+      "registry_sha256": "dfff07d929db979913f166ec94a6f5ecad4c70cfed8eb5c9cbe7e464455e46f5",
+      "bytes": 7645
+    }
+  },
+  "torch": "2.7.1+cpu",
+  "cuda_available": false,
+  "bin_header": [
+    64,
+    172,
+    5,
+    8,
+    4,
+    512,
+    512
+  ],
+  "tokenization": {
+    "FRONT=BLOCKED LEFT=OPEN RIGHT=OPEN BACK=UNKNOWN": [
+      410,
+      453,
+      461,
+      441,
+      458,
+      434,
+      64,
+      445,
+      438,
+      441,
+      457,
+      462,
+      459,
+      455,
+      307,
+      459,
+      453,
+      434,
+      64,
+      441,
+      460,
+      459,
+      458,
+      410,
+      461,
+      442,
+      463,
+      440,
+      434,
+      64,
+      441,
+      460,
+      459,
+      458,
+      368,
+      447,
+      457,
+      462,
+      64,
+      471,
+      458,
+      462,
+      458,
+      441,
+      448,
+      458
+    ],
+    "f0l1r1b? F0L1R0 P3 D0 C0 A=": [
+      272,
+      477,
+      421,
+      475,
+      420,
+      475,
+      430,
+      450,
+      410,
+      453,
+      477,
+      438,
+      475,
+      461,
+      477,
+      410,
+      460,
+      472,
+      410,
+      455,
+      477,
+      410,
+      457,
+      477,
+      410,
+      447,
+      64
+    ],
+    "FORWARD": [
+      410,
+      453,
+      441,
+      461,
+      448,
+      447,
+      461,
+      455
+    ],
+    "LEFT": [
+      307,
+      459,
+      453,
+      434
+    ],
+    "RIGHT": [
+      410,
+      461,
+      442,
+      463,
+      440,
+      434
+    ],
+    "BACK": [
+      368,
+      447,
+      457,
+      462
+    ],
+    "HOVER": [
+      320,
+      441,
+      470,
+      459,
+      461
+    ]
+  }
+}

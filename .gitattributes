@@ -1,0 +1,10 @@
+# Preserve archived inputs and evidence byte-for-byte across checkouts.
+data/phase3/v1/manifest.json -text
+data/phase3/v2/** -text
+data/phase4/v3/manifest.json -text
+data/phase4/v4/manifest.json -text
+data/phase4/v5/** -text
+results/phase3/checkpoint-inspection.json -text
+results/phase4/training/20261210T220548_v5_warmstart_seed47*/** -text
+results/ardupilot/flights/20261213T081733479353_navigate/events.jsonl -text
+results/ardupilot/flights/20261213T084156995837_navigate/events.jsonl -text

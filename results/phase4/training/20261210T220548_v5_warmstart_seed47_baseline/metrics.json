@@ -1,0 +1,124 @@
+{
+  "stage": "baseline",
+  "dataset_version": "v5",
+  "seed": 47,
+  "input_protocol": "phase4-edge-marks-parent-allowed-v4",
+  "checkpoint": "models/tinystories/phase4-runs/20261210T215609_v4_warmstart_seed46/best.pt",
+  "checkpoint_sha256": "a1af77d2bbbde5808df5dcf676af42cff85fe777c027d988de43a3b10c0578d0",
+  "validation": {
+    "accuracy": 0.995,
+    "macro_f1": 0.9949990115208912,
+    "confusion_matrix": [
+      [
+        791,
+        3,
+        5,
+        1,
+        0
+      ],
+      [
+        1,
+        793,
+        4,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        796,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        800,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        800
+      ]
+    ],
+    "invalid_by_class": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "labels": [
+      "F",
+      "L",
+      "R",
+      "B",
+      "H"
+    ],
+    "invalid_rate": 0.0,
+    "samples": 4000,
+    "seconds": 5.136571370996535
+  },
+  "test": {
+    "accuracy": 0.99425,
+    "macro_f1": 0.9942490226834233,
+    "confusion_matrix": [
+      [
+        792,
+        2,
+        4,
+        2,
+        0
+      ],
+      [
+        1,
+        792,
+        2,
+        5,
+        0
+      ],
+      [
+        0,
+        5,
+        794,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        799,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        800
+      ]
+    ],
+    "invalid_by_class": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "labels": [
+      "F",
+      "L",
+      "R",
+      "B",
+      "H"
+    ],
+    "invalid_rate": 0.0,
+    "samples": 4000,
+    "seconds": 4.9963153209973825
+  }
+}

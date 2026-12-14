@@ -1,0 +1,136 @@
+{
+  "run_id": "20261210T220548_v5_warmstart_seed47",
+  "stage": "warmstart",
+  "dataset_version": "v5",
+  "seed": 47,
+  "steps": 400,
+  "batch": 64,
+  "learning_rate": 0.0001,
+  "optimizer": "AdamW",
+  "sampler": "32 cyclic generic curriculum + 32 topology rows; cosine LR to 0.00002",
+  "device": "cpu",
+  "parameters": 260032,
+  "protocol": "phase4-edge-marks-parent-allowed-v4",
+  "source_checkpoint_sha256": "a1af77d2bbbde5808df5dcf676af42cff85fe777c027d988de43a3b10c0578d0",
+  "checkpoint": "models/tinystories/phase4-runs/20261210T220548_v5_warmstart_seed47/best.pt",
+  "checkpoint_sha256": "16e1e45c4e554b20dc2637508f60795aafda4af78155341580069a5a1298de77",
+  "checkpoint_bytes": 1056055,
+  "validation": {
+    "accuracy": 0.99925,
+    "macro_f1": 0.9992496857402291,
+    "confusion_matrix": [
+      [
+        800,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        800,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        797,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        800,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        800
+      ]
+    ],
+    "invalid_by_class": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "labels": [
+      "F",
+      "L",
+      "R",
+      "B",
+      "H"
+    ],
+    "invalid_rate": 0.0,
+    "samples": 4000,
+    "seconds": 4.954441528003372
+  },
+  "test": {
+    "accuracy": 0.99825,
+    "macro_f1": 0.9982496843719393,
+    "confusion_matrix": [
+      [
+        799,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        799,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        796,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        799,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        800
+      ]
+    ],
+    "invalid_by_class": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "labels": [
+      "F",
+      "L",
+      "R",
+      "B",
+      "H"
+    ],
+    "invalid_rate": 0.0,
+    "samples": 4000,
+    "seconds": 5.184720162003941
+  },
+  "seconds": 108.28566516999854,
+  "peak_rss_mib": 454.02734375
+}
