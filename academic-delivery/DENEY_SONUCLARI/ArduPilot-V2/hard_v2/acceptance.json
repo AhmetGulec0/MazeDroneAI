@@ -1,0 +1,539 @@
+{
+  "maze": "hard_v2",
+  "mission_id": "20261213T091127096250_navigate",
+  "source": "REAL_ARDUCOPTER_SITL",
+  "result": "FAILED",
+  "goal_reached": false,
+  "goal_reached_at_s": null,
+  "post_action_settling": {
+    "samples": 69,
+    "fresh_post_action_count": 69,
+    "elapsed_s": 3.294,
+    "fixed_wait_equivalent_s": 20.7
+  },
+  "closest_airborne_goal_m": 25.592,
+  "duration_s": 851.358,
+  "armed_to_disarm_s": 806.264,
+  "acceptance_limit_s": 900,
+  "safety_timeout_with_landing_reserve_s": 825,
+  "decision_limit": 120,
+  "llm_decisions": 70,
+  "collision_events": 0,
+  "wall_contact_topics": 49,
+  "landed_disarmed": true,
+  "visited_cell_sequence": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "visited_junctions": [
+    {
+      "cell": [
+        2,
+        0
+      ],
+      "open_directions": 3
+    },
+    {
+      "cell": [
+        3,
+        0
+      ],
+      "open_directions": 3
+    },
+    {
+      "cell": [
+        3,
+        1
+      ],
+      "open_directions": 3
+    },
+    {
+      "cell": [
+        2,
+        1
+      ],
+      "open_directions": 3
+    },
+    {
+      "cell": [
+        2,
+        4
+      ],
+      "open_directions": 3
+    },
+    {
+      "cell": [
+        3,
+        5
+      ],
+      "open_directions": 4
+    },
+    {
+      "cell": [
+        5,
+        3
+      ],
+      "open_directions": 3
+    }
+  ],
+  "visited_dead_ends": [
+    [
+      6,
+      0
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      6,
+      3
+    ]
+  ],
+  "verified_dead_end_returns": [
+    {
+      "dead_end": [
+        6,
+        0
+      ],
+      "returned_to": [
+        5,
+        0
+      ]
+    },
+    {
+      "dead_end": [
+        1,
+        2
+      ],
+      "returned_to": [
+        0,
+        2
+      ]
+    },
+    {
+      "dead_end": [
+        4,
+        4
+      ],
+      "returned_to": [
+        4,
+        5
+      ]
+    }
+  ],
+  "repeated_corridors": [
+    {
+      "cells": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "traversals": 3
+    },
+    {
+      "cells": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "traversals": 3
+    },
+    {
+      "cells": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "traversals": 2
+    },
+    {
+      "cells": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "traversals": 2
+    },
+    {
+      "cells": [
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "traversals": 2
+    },
+    {
+      "cells": [
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "traversals": 2
+    },
+    {
+      "cells": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "traversals": 2
+    },
+    {
+      "cells": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "traversals": 2
+    },
+    {
+      "cells": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "traversals": 2
+    },
+    {
+      "cells": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "traversals": 2
+    },
+    {
+      "cells": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "traversals": 2
+    },
+    {
+      "cells": [
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "traversals": 2
+    },
+    {
+      "cells": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "traversals": 2
+    }
+  ],
+  "repeated_same_direction": [
+    {
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        1,
+        0
+      ],
+      "traversals": 2
+    },
+    {
+      "from": [
+        1,
+        0
+      ],
+      "to": [
+        2,
+        0
+      ],
+      "traversals": 2
+    },
+    {
+      "from": [
+        2,
+        0
+      ],
+      "to": [
+        3,
+        0
+      ],
+      "traversals": 2
+    },
+    {
+      "from": [
+        3,
+        0
+      ],
+      "to": [
+        3,
+        1
+      ],
+      "traversals": 2
+    }
+  ],
+  "error": "RuntimeError: Mission timeout",
+  "visit_definition": "Recorded altitude >= 1 m, within 0.85 m of cell center. Junctions have >=3 open directions. Geometry used only in post-flight analysis.",
+  "screenshot": "gazebo-hard-v2.jpg"
+}

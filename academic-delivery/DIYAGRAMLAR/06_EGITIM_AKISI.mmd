@@ -1,0 +1,10 @@
+flowchart TD
+ A[Korunan V4 checkpoint] --> D[Küçük V5 fine-tuning]
+ B[501 eğitim topolojisi, 20000 satır] --> D
+ C[4325 genel hafıza curriculum örneği] --> D
+ D --> E[400 adım, seed47, AdamW, CPU]
+ E --> F[Validation ile checkpoint seç]
+ F --> G[Ayrı 4000 test örneği]
+ G --> H[20 bağımsız sentetik kapalı döngü]
+ H --> I[Gerçek Easy ve Medium kayıtları]
+ J[Final dünyaları ve test topolojileri] -. eğitimden dışlanır .-> B

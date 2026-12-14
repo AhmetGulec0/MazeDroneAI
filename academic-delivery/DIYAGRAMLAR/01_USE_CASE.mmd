@@ -1,0 +1,9 @@
+flowchart LR
+ U[Operatör / Ahmet Güleç] --> A[Model ve labirent seç]
+ U --> B[Simülasyon ve görev başlat]
+ U --> C[Canlı telemetri ve LLM kararlarını izle]
+ U --> D[Güvenli durdur / iniş iste]
+ U --> E[Deney geçmişini incele ve dışa aktar]
+ B --> P[Gerçek PX4 / Gazebo]
+ C --> L[Yerel LLM sağlayıcısı]
+ D --> P

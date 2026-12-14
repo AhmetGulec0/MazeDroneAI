@@ -1,0 +1,151 @@
+{
+  "maze": "easy_v2",
+  "mission_id": "20261213T081733479353_navigate",
+  "source": "REAL_ARDUCOPTER_SITL",
+  "result": "COMPLETED",
+  "goal_reached": true,
+  "closest_airborne_goal_m": 0.009,
+  "duration_s": 277.662,
+  "armed_to_disarm_s": 240.7,
+  "acceptance_limit_s": 360,
+  "safety_timeout_with_landing_reserve_s": 290,
+  "decision_limit": 60,
+  "llm_decisions": 21,
+  "collision_events": 0,
+  "wall_contact_topics": 14,
+  "landed_disarmed": true,
+  "visited_cell_sequence": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "visited_junctions": [
+    {
+      "cell": [
+        1,
+        1
+      ],
+      "open_directions": 3
+    },
+    {
+      "cell": [
+        2,
+        2
+      ],
+      "open_directions": 4
+    },
+    {
+      "cell": [
+        3,
+        2
+      ],
+      "open_directions": 3
+    },
+    {
+      "cell": [
+        3,
+        1
+      ],
+      "open_directions": 3
+    },
+    {
+      "cell": [
+        4,
+        1
+      ],
+      "open_directions": 3
+    }
+  ],
+  "visited_dead_ends": [
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "verified_dead_end_returns": [
+    {
+      "dead_end": [
+        3,
+        3
+      ],
+      "returned_to": [
+        3,
+        2
+      ]
+    },
+    {
+      "dead_end": [
+        3,
+        0
+      ],
+      "returned_to": [
+        3,
+        1
+      ]
+    }
+  ],
+  "error": null,
+  "visit_definition": "Recorded altitude >= 1 m, within 0.85 m of cell center. Junctions have >=3 open directions. Geometry used only in post-flight analysis.",
+  "screenshot": "gazebo-easy-v2.jpg"
+}

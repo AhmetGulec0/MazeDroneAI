@@ -1,0 +1,14 @@
+flowchart TD
+ A[Gerçek bağlantıları kur] --> B[Sensör ve estimator kararlılığını doğrula]
+ B --> C[Arm ve Offboard yükseliş]
+ C --> D[Hover doğrula]
+ D --> E[LiDAR ve gözlenen hafızayı oku]
+ E --> F[Gerçek LLM inference]
+ F --> G[Şema ve güvenlik vetosu]
+ G --> H[Sınırlı hareket, sürekli sensör denetimi]
+ H --> I{Hedefe ulaşıldı mı?}
+ I -- Hayır --> E
+ I -- Evet --> J[Hold / iniş / disarm]
+ G -- Hata --> J
+ H -- UNKNOWN, stop veya ihlal --> J
+ J --> K[Ham sonuç kaydını yaz]

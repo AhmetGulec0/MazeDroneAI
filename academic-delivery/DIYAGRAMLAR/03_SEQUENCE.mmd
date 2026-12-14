@@ -1,0 +1,20 @@
+sequenceDiagram
+ actor U as Operatör
+ participant D as Dashboard / Controller
+ participant M as Phase4Mission
+ participant S as LiDAR ve hafıza
+ participant L as Yerel LLM
+ participant P as SafeFlight / PX4
+ U->>D: Görevi Başlat
+ D->>M: Gerçek görev süreci
+ M->>P: Sağlık, kararlılık, arm ve hover
+ loop Hedefe ulaşılana kadar
+ M->>S: Güncel yerel gözlem
+ S-->>M: Sektörler, edge mark ve izinler
+ M->>L: Serileştirilmiş gözlem
+ L-->>M: Gerçek model eylemi
+ M->>P: Doğrulanmış sınırlı hareket
+ P-->>M: Gerçek telemetri ve hareket sonucu
+ end
+ M->>P: Kontrollü hold, iniş, disarm
+ M-->>D: CSV / JSONL / canlı paket

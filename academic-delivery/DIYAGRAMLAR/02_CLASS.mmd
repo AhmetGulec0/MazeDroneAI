@@ -1,0 +1,53 @@
+classDiagram
+ class Phase4Mission {
+  run()
+  observation()
+  decision()
+  safety()
+ }
+ class SafeFlight {
+  takeoff()
+  land()
+  motion_check()
+  preflight_check()
+ }
+ class Flight {
+  connect()
+  execute()
+  control()
+ }
+ class Phase4Sensors
+ class EvidenceScan {
+  evidence()
+  swept_clear()
+  all_evidence()
+ }
+ class TopologicalMemory {
+  observe()
+  complete()
+  export()
+ }
+ class Phase4Tiny {
+  decide()
+ }
+ class EvidencePrompt {
+  build()
+ }
+ class LiveRecorder {
+  event()
+  sample()
+ }
+ class Controller {
+  start_sim()
+  start_mission()
+  stop()
+  close_sim()
+ }
+ Flight <|-- SafeFlight
+ Phase4Mission --> SafeFlight
+ Phase4Mission --> Phase4Sensors
+ Phase4Sensors --> EvidenceScan
+ Phase4Mission --> TopologicalMemory
+ Phase4Mission --> Phase4Tiny
+ Phase4Mission --> LiveRecorder
+ Controller --> Phase4Mission : ayrÄ± sÃ¼reÃ§ baÅŸlatÄ±r

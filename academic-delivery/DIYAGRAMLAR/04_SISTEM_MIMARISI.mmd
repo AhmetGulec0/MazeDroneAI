@@ -1,0 +1,12 @@
+flowchart LR
+ G[Gazebo: LiDAR ve temas] --> M[Phase4Mission]
+ P[PX4 SITL / MAVSDK] --> M
+ M --> L[Gemma 3 veya TinyStories V5]
+ L --> V[Şema doğrulama ve güvenlik]
+ V --> P
+ M --> R[CSV / JSONL / atomik canlı JSON]
+ R --> B[FastAPI ve SSE]
+ B --> W[Windows localhost köprüsü]
+ W --> U[React / TypeScript panel]
+ S[SDF tam geometri] --> U
+ U -. güvenli durdurma isteği .-> M
