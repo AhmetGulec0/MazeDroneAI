@@ -2,6 +2,7 @@
 
 import argparse
 import asyncio
+from contextlib import ExitStack
 from copy import deepcopy
 from datetime import datetime, timezone
 import os
@@ -124,7 +125,7 @@ class IrisSensors(Phase4Sensors):
                 break
 
 
-async def run_mission(maze, timeout, operator_file=None, max_decisions=None, telemetry_settle=False):
+async def run_mission(maze, timeout, operator_file=None, max_decisions=None, telemetry_settle=False, gui=False):
     stopped = asyncio.Event()
     loop = asyncio.get_running_loop()
     for sig in (signal.SIGINT, signal.SIGTERM):
@@ -150,7 +151,7 @@ async def run_mission(maze, timeout, operator_file=None, max_decisions=None, tel
                   '--defaults', f'{ROOT / "copter.parm"},{ROOT / "gazebo-iris.parm"}',
                   '--home', f'{START_LATITUDE},{START_LONGITUDE},584,90', '--sysid', str(SITL_SYSTEM_ID),
                   '--serial0', f'udpclient:127.0.0.1:{MAVLINK_PORT}', '--serial1', 'none', '--serial2', 'none']
-    with launch(gz_command, run, env, gz_log) as gz:
+    with launch(gz_command, run, env, gz_log) as gz, ExitStack() as viewers:
         with launch(ap_command, run, env, ap_log) as ap:
             sensors = IrisSensors(maze, walls)
 
@@ -162,6 +163,11 @@ async def run_mission(maze, timeout, operator_file=None, max_decisions=None, tel
                 return 'JSON received:' in read_log(ap_log) and sensors.scan is not None
 
             await wait_for('ArduCopter JSON and real Iris Gazebo LiDAR', linked, 35)
+            if gui:
+                gui_log = run / 'gazebo-gui.log'
+                # A GUI-only client joins the running Gazebo server using its environment.
+                viewers.enter_context(launch(['gz', 'sim', '-g'], run, env, gui_log))
+                note(f'GAZEBO_GUI_LOG={gui_log}')
             note(f'LIDAR {len(sensors.scan.ranges)} rays, range={sensors.scan.range_max} m, walls={walls}')
             recorder = LiveRecorder(maze, 'navigate', 'tinystories', output=PROJECT / 'results/ardupilot/flights',
                                     live_path=PROJECT / 'logs/ardupilot-live.json', source='REAL_ARDUCOPTER_SITL',
@@ -189,8 +195,9 @@ if __name__ == '__main__':
     parser.add_argument('--operator-file', type=Path)
     parser.add_argument('--max-decisions', type=int)
     parser.add_argument('--telemetry-settle', action='store_true')
+    parser.add_argument('--gui', action='store_true', help='Open a 3D client for the current Gazebo server')
     args = parser.parse_args()
     if args.max_decisions is not None and args.max_decisions < 1:
         parser.error('--max-decisions must be positive')
     raise SystemExit(asyncio.run(run_mission(args.maze, args.timeout, args.operator_file,
-                                            args.max_decisions, args.telemetry_settle)))
+                                            args.max_decisions, args.telemetry_settle, args.gui)))
