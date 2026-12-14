@@ -13,6 +13,14 @@
 - [WSL ağ modeli](https://learn.microsoft.com/en-us/windows/wsl/networking): NAT ve mirrored ağ farkları.
 - [MAVSDK PyPI](https://pypi.org/project/mavsdk/4.4.0/), [Pytest PyPI](https://pypi.org/project/pytest/9.2.0/).
 
+## Temiz klondan ArduPilot Easy V2
+
+Windows'ta `Start-MazeDrone-ArduPilot.cmd` dosyasını klonun içinden açın. Başlatıcı, çalışma dizinini kendi konumundan alır. WSL Ubuntu-24.04 üzerinde `mazedrone` kullanıcısının hazır `~/MazeDroneAI/.venv` ve `~/MazeDroneAI/training-venv` ortamları kullanılır. ArduCopter 4.7.3, ArduPilot Gazebo eklentisi ve SITL parametreleri `~/MazeDroneAI-ArduPilot` altında beklenir. Gazebo 3D istemcisi için WSLg gerekir. ArduPilot altyapısını ilk kez hazırlamak için klon kökünden `bash integrations/ardupilot_sitl/setup.sh` çalıştırılır.
+
+ArduPilot uçuşu, klondaki [LiDAR sensör tanımını](../vendor/px4-gazebo-models/lidar_2d_v2.sensor.xml) kullanır. Bunun için ayrı PX4 çalışma ağacı gerekmez. 1.080 örnek, 30 Hz, 30 m azami menzil ve özgün gürültü ayarı korunur. Yalnızca sensör XML'i alınmıştır. Kaynak, [PX4-gazebo-models e05f4312 içindeki lidar_2d_v2](https://github.com/PX4/PX4-gazebo-models/blob/e05f4312d3f28aa621157610584a4870406cb6d3/models/lidar_2d_v2/model.sdf). Telif ve [BSD 3-Clause lisansı](../vendor/px4-gazebo-models/LICENSE) depo içinde yer alır.
+
+Easy V2 başlatıcısında görev kesimi 325 saniyedir. 360 saniyelik kabul penceresinin kalan 35 saniyesi iniş ve disarm için ayrılır. İniş, yer ve disarm telemetrisi doğrulanana kadar mevcut güvenlik akışını izler. [Önceki iki uçuşun zaman karşılaştırması](V5_REVIEW_EVIDENCE.md#easy-v2-temiz-klon-zaman-karşılaştırması) bu ayarın dayanağını gösterir.
+
 ## Windows ve Ubuntu
 
 Önce `scripts/check_environment.ps1` çalıştırılır. Ubuntu yoksa PowerShell'de:

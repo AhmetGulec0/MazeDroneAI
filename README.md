@@ -4,7 +4,7 @@
 
 Ana gösterimler **Easy V2** ve **Medium V2**. İkisi de ArduCopter 4.7.3 ile hedefe ulaştı ve güvenli iniş yaptı. **Hard V2** deneysel seçenektir ve kayıtlı uçuş hedefe ulaşmadan güvenli inişle sonlandı. Fiziksel drone doğrulanmadı.
 
-Projeyi C:/ProjeX/MazeDroneAI konumuna açın. Windows, WSL Ubuntu-24.04 (mazedrone kullanıcısı), Gazebo Harmonic, MAVSDK 4.4 ve TinyStories ortamı gerekir. [Kurulum kılavuzu](docs/INSTALLATION.md) Linux Python ortamını ve Iris LiDAR tanımında kullanılan mevcut PX4 Gazebo varlıklarını açıklar. WSL'de `bash integrations/ardupilot_sitl/setup.sh` ArduCopter SITL ve Gazebo eklentisini hazırlar. Kurulu WSL ortamı ve derlenmiş SITL kaynak ZIP'ine dahil değildir.
+Klonu seçtiğiniz klasöre açın. Windows, WSL Ubuntu-24.04 (mazedrone kullanıcısı), Gazebo Harmonic, MAVSDK 4.4 ve TinyStories ortamı gerekir. [ArduPilot kurulum kılavuzu](docs/INSTALLATION.md#temiz-klondan-ardupilot-easy-v2), hazır WSL ortamlarının ve klondaki Iris LiDAR tanımının kullanımını açıklar. WSL'de `bash integrations/ardupilot_sitl/setup.sh` ArduCopter SITL ve Gazebo eklentisini hazırlar. Kurulu WSL ortamı ve derlenmiş SITL kaynak ZIP'ine dahil değildir.
 
 - **MazeDrone AI** masaüstü kısayolu veya `Start-MazeDrone-ArduPilot.cmd` Easy V2 görevini doğrudan başlatır ve logs/ dizinini hazırlar.
 - Paneli PowerShell'de `./scripts/start_dashboard.ps1` ile açın. Panel ortamı ilk kurulumda WSL'de `bash scripts/setup_dashboard.sh` ile hazırlanır. Panelde Easy V2 veya Medium V2, TinyStories ve **ArduPilot ile Başlat** seçilir.

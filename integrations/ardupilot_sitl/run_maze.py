@@ -59,10 +59,9 @@ def prepare_world(maze, run):
                 if (control.findtext('jointName') or '').startswith('gimbal::'):
                     plugin.remove(control)
 
-    # Reuse the PX4 experiment's optical scan specification and keep the ray
-    # origin 12 cm forward, as expected by the existing swept-clearance check.
-    px4_lidar = Path.home() / 'MazeDroneAI/PX4-Autopilot/Tools/simulation/gz/models/lidar_2d_v2/model.sdf'
-    sensor = ET.parse(px4_lidar).find('.//sensor[@type="gpu_lidar"]')
+    # Keep the 12 cm forward ray origin used by the swept-clearance check.
+    lidar_definition = PROJECT / 'vendor/px4-gazebo-models/lidar_2d_v2.sensor.xml'
+    sensor = ET.parse(lidar_definition).getroot()
     sensor.find('pose').text = '0 0 0 0 0 0'
     sensor.find('always_on').text = '1'
     ET.SubElement(sensor, 'topic').text = LIDAR_TOPIC
